@@ -1,0 +1,314 @@
+[
+  {
+    "id": 1,
+    "name": "Manali Snow Escape",
+    "location": "Himachal Pradesh, India",
+    "region": "North India",
+    "category": "Mountains",
+    "price": "₹12,999",
+    "numericPrice": 12999,
+    "estimatedBudget": "₹12,000 – ₹18,000 per person (4 Days / 3 Nights)",
+    "bestTime": "October to February (Snow) & March to June (Pleasant)",
+    "rating": 4.9,
+    "duration": "4 Days / 3 Nights",
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=900&q=80",
+    "description": "Snow-capped peaks, Solang Valley adventures, cozy wooden cafes, and scenic river trails in the heart of Himachal.",
+    "attractions": [
+      "Solang Valley Adventure Point",
+      "Rohtang Pass Snow View",
+      "Hadimba Devi Temple",
+      "Old Manali Cafes & Mall Road"
+    ],
+    "travelInfo": {
+      "nearestHub": "Bhuntar Airport (50 km) / Chandigarh Railway Station (310 km)",
+      "localTransport": "Private cabs, local HRTC buses, and rented bikes",
+      "idealFor": "Adventure seekers, snow lovers, and couples"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Goa Tropical Paradise",
+    "location": "North & South Goa, India",
+    "region": "West India",
+    "category": "Beach",
+    "price": "₹9,499",
+    "numericPrice": 9499,
+    "estimatedBudget": "₹9,000 – ₹15,000 per person (3 Days / 2 Nights)",
+    "bestTime": "November to February (Cool & Festive Season)",
+    "rating": 4.8,
+    "duration": "3 Days / 2 Nights",
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=900&q=80",
+    "description": "Golden beaches, vibrant sunset shacks, Portuguese heritage forts, and thrilling water sports along the Arabian Sea.",
+    "attractions": [
+      "Baga & Calangute Beach Water Sports",
+      "Fort Aguada & Chapora Fort",
+      "Palolem Silent Beach (South Goa)",
+      "Fontainhas Latin Quarter Heritage Walk"
+    ],
+    "travelInfo": {
+      "nearestHub": "Dabolim (GOI) & Mopa (GOX) Airports / Madgaon Railway Station",
+      "localTransport": "Self-drive scooters, rented cars, and local ferries",
+      "idealFor": "Friends groups, beach lovers, and weekend travelers"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Jaipur Royal Heritage",
+    "location": "Rajasthan, India",
+    "region": "North India",
+    "category": "Heritage",
+    "price": "₹10,999",
+    "numericPrice": 10999,
+    "estimatedBudget": "₹10,500 – ₹16,000 per person (3 Days / 2 Nights)",
+    "bestTime": "October to March (Cool Desert Winter)",
+    "rating": 4.7,
+    "duration": "3 Days / 2 Nights",
+    "image": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=900&q=80",
+    "description": "Majestic hilltop forts, pink sandstone palaces, colorful Johari bazaars, and authentic Rajasthani royal hospitality.",
+    "attractions": [
+      "Amer Fort & Maota Lake",
+      "Hawa Mahal (Palace of Winds)",
+      "City Palace & Jantar Mantar",
+      "Nahargarh Fort Sunset Viewpoint"
+    ],
+    "travelInfo": {
+      "nearestHub": "Jaipur International Airport (12 km) / Jaipur Junction",
+      "localTransport": "Auto-rickshaws, Jaipur Metro, and app-based cabs",
+      "idealFor": "History buffs, families, and photography enthusiasts"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Munnar & Alleppey Backwaters",
+    "location": "Kerala, India",
+    "region": "South India",
+    "category": "Nature",
+    "price": "₹14,999",
+    "numericPrice": 14999,
+    "estimatedBudget": "₹14,500 – ₹22,000 per person (5 Days / 4 Nights)",
+    "bestTime": "September to March (Lush Greenery & Calm Waters)",
+    "rating": 4.9,
+    "duration": "5 Days / 4 Nights",
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=900&q=80",
+    "description": "Emerald tea plantations, misty hills, traditional houseboat stays, and serene coconut-lined backwater canals.",
+    "attractions": [
+      "Eravikulam National Park & Tea Gardens",
+      "Alleppey Overnight Houseboat Cruise",
+      "Mattupetty Dam & Echo Point",
+      "Fort Kochi Chinese Fishing Nets"
+    ],
+    "travelInfo": {
+      "nearestHub": "Cochin International Airport (COK) / Ernakulam Junction",
+      "localTransport": "Private tourist cabs, KSRTC buses, and houseboats",
+      "idealFor": "Families, honeymooners, and nature seekers"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Lonavala & Mahabaleshwar",
+    "location": "Maharashtra, India",
+    "region": "West India",
+    "category": "Mountains",
+    "price": "₹6,499",
+    "numericPrice": 6499,
+    "estimatedBudget": "₹6,000 – ₹10,000 per person (2 Days / 1 Night)",
+    "bestTime": "July to February (Monsoon Waterfalls & Cool Winter)",
+    "rating": 4.6,
+    "duration": "2 Days / 1 Night",
+    "image": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=900&q=80",
+    "description": "Sahyadri valley viewpoints, lush monsoon waterfalls, strawberry farms, and peaceful hill-station retreats.",
+    "attractions": [
+      "Tiger's Leap & Bhushi Dam",
+      "Arthur's Seat & Venna Lake",
+      "Mapro Garden Strawberry Farms",
+      "Pratapgad Historical Fort"
+    ],
+    "travelInfo": {
+      "nearestHub": "Pune Airport (65 km) / Lonavala Railway Station",
+      "localTransport": "Mumbai-Pune Expressway cabs, local taxis, and bikes",
+      "idealFor": "Quick weekend escapes from Pune and Mumbai"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Rishikesh Ganga Retreat",
+    "location": "Uttarakhand, India",
+    "region": "North India",
+    "category": "Adventure",
+    "price": "₹8,999",
+    "numericPrice": 8999,
+    "estimatedBudget": "₹8,500 – ₹13,500 per person (3 Days / 2 Nights)",
+    "bestTime": "September to November & February to May",
+    "rating": 4.8,
+    "duration": "3 Days / 2 Nights",
+    "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=900&q=80",
+    "description": "White-water river rafting, iconic suspension bridges, riverside camping, and evening Ganga Aarti serenity.",
+    "attractions": [
+      "16 km Shivpuri River Rafting",
+      "Laxman Jhula & Ram Jhula",
+      "Triveni Ghat Evening Ganga Aarti",
+      "Beatles Ashram & Neer Garh Waterfall"
+    ],
+    "travelInfo": {
+      "nearestHub": "Jolly Grant Airport Dehradun (20 km) / Haridwar Junction (25 km)",
+      "localTransport": "Shared Vikram autos, rented scooters, and walking bridges",
+      "idealFor": "Thrill seekers, solo backpackers, and spiritual travelers"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Leh-Ladakh High Passes",
+    "location": "Ladakh, India",
+    "region": "North India",
+    "category": "Adventure",
+    "price": "₹21,999",
+    "numericPrice": 21999,
+    "estimatedBudget": "₹21,000 – ₹30,000 per person (6 Days / 5 Nights)",
+    "bestTime": "May to September (Clear Mountain Passes)",
+    "rating": 4.9,
+    "duration": "6 Days / 5 Nights",
+    "image": "https://images.unsplash.com/photo-1581793745862-99fde7fa73d2?auto=format&fit=crop&w=900&q=80",
+    "description": "Turquoise Pangong Lake, Khardung La pass, ancient Buddhist monasteries, and dramatic Himalayan desert landscapes.",
+    "attractions": [
+      "Pangong Tso Lake",
+      "Khardung La Motorable Pass",
+      "Nubra Valley Sand Dunes & Double-Hump Camels",
+      "Thiksey & Hemis Monasteries"
+    ],
+    "travelInfo": {
+      "nearestHub": "Kushok Bakula Rimpochee Airport, Leh (4 km)",
+      "localTransport": "SUV cabs, tempo travelers, and Royal Enfield bike rentals",
+      "idealFor": "Bikers, adventure enthusiasts, and landscape photographers"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Andaman Coral Islands",
+    "location": "Port Blair & Havelock, India",
+    "region": "South India",
+    "category": "Beach",
+    "price": "₹24,499",
+    "numericPrice": 24499,
+    "estimatedBudget": "₹24,000 – ₹34,000 per person (5 Days / 4 Nights)",
+    "bestTime": "October to May (Calm Turquoise Waters)",
+    "rating": 4.9,
+    "duration": "5 Days / 4 Nights",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
+    "description": "Crystal-clear turquoise lagoons, white-sand Radhanagar Beach, coral reef scuba diving, and historic island forts.",
+    "attractions": [
+      "Radhanagar Beach (Swaraj Dweep)",
+      "Elephant Beach Snorkeling & Scuba Diving",
+      "Cellular Jail Light & Sound Show",
+      "Ross Island Heritage Ruins"
+    ],
+    "travelInfo": {
+      "nearestHub": "Veer Savarkar International Airport, Port Blair",
+      "localTransport": "High-speed private catamarans (Makruzz), govt ferries, and cabs",
+      "idealFor": "Honeymooners, divers, and island beach lovers"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Varanasi Spiritual Ghats",
+    "location": "Uttar Pradesh, India",
+    "region": "North India",
+    "category": "Heritage",
+    "price": "₹7,999",
+    "numericPrice": 7999,
+    "estimatedBudget": "₹7,500 – ₹12,000 per person (3 Days / 2 Nights)",
+    "bestTime": "October to March (Pleasant Winter Mornings)",
+    "rating": 4.8,
+    "duration": "3 Days / 2 Nights",
+    "image": "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=900&q=80",
+    "description": "Sunrise boat rides along ancient Ganga ghats, grand evening Ganga Aarti, sacred temples, and timeless alleyways.",
+    "attractions": [
+      "Dashashwamedh Ghat Evening Ganga Aarti",
+      "Sunrise Rowing Boat Ride on the Ganges",
+      "Kashi Vishwanath Temple Corridor",
+      "Sarnath Buddhist Stupa & Museum"
+    ],
+    "travelInfo": {
+      "nearestHub": "Lal Bahadur Shastri Airport (26 km) / Varanasi Junction",
+      "localTransport": "E-rickshaws, cycle rickshaws, and ghat boats",
+      "idealFor": "Cultural explorers, families, and spiritual seekers"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Meghalaya Living Root Trails",
+    "location": "Shillong & Cherrapunji, India",
+    "region": "East India",
+    "category": "Nature",
+    "price": "₹16,499",
+    "numericPrice": 16499,
+    "estimatedBudget": "₹16,000 – ₹23,000 per person (5 Days / 4 Nights)",
+    "bestTime": "October to April (Clear Dawki River & Misty Hills)",
+    "rating": 4.9,
+    "duration": "5 Days / 4 Nights",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80",
+    "description": "Crystal-clear Dawki river boating, double-decker living root bridges, roaring waterfalls, and cloud-kissed canyons.",
+    "attractions": [
+      "Nongriat Double-Decker Living Root Bridge",
+      "Umngot River Transparent Boating, Dawki",
+      "Nohkalikai & Seven Sisters Waterfalls",
+      "Laitlum Canyons & Mawlynnong Clean Village"
+    ],
+    "travelInfo": {
+      "nearestHub": "Guwahati Airport (120 km) / Shillong Airport (30 km)",
+      "localTransport": "Private tourist SUVs and local shared cabs",
+      "idealFor": "Nature lovers, trekkers, and offbeat explorers"
+    }
+  },
+  {
+    "id": 11,
+    "name": "Hampi Stone Chariot & Ruins",
+    "location": "Karnataka, India",
+    "region": "South India",
+    "category": "Heritage",
+    "price": "₹8,499",
+    "numericPrice": 8499,
+    "estimatedBudget": "₹8,000 – ₹12,500 per person (3 Days / 2 Nights)",
+    "bestTime": "October to February (Ideal for Temple Walks)",
+    "rating": 4.7,
+    "duration": "3 Days / 2 Nights",
+    "image": "https://images.unsplash.com/photo-1600100397608-f010f423b971?auto=format&fit=crop&w=900&q=80",
+    "description": "UNESCO World Heritage Vijayanagara temple ruins, iconic Stone Chariot, boulder-strewn hills, and Tungabhadra coracle rides.",
+    "attractions": [
+      "Vittala Temple & Iconic Stone Chariot",
+      "Virupaksha Temple & Hampi Bazaar",
+      "Matanga Hill Sunrise Viewpoint",
+      "Tungabhadra River Coracle Boat Ride"
+    ],
+    "travelInfo": {
+      "nearestHub": "Hosapete Junction (13 km) / Hubballi Airport (165 km)",
+      "localTransport": "Rented mopeds, bicycles, and auto-rickshaws",
+      "idealFor": "Architecture lovers, backpackers, and weekend travelers"
+    }
+  },
+  {
+    "id": 12,
+    "name": "Darjeeling Himalayan Tea Mist",
+    "location": "West Bengal, India",
+    "region": "East India",
+    "category": "Mountains",
+    "price": "₹13,499",
+    "numericPrice": 13499,
+    "estimatedBudget": "₹13,000 – ₹19,000 per person (4 Days / 3 Nights)",
+    "bestTime": "March to May & October to December (Kanchenjunga Views)",
+    "rating": 4.8,
+    "duration": "4 Days / 3 Nights",
+    "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80",
+    "description": "Golden sunrise over Mount Kanchenjunga, heritage Darjeeling Toy Train rides, and aromatic hillside tea estates.",
+    "attractions": [
+      "Tiger Hill Kanchenjunga Sunrise",
+      "Darjeeling Himalayan Railway (Toy Train)",
+      "Happy Valley Tea Estate Tour",
+      "Batasia Loop & Peace Pagoda"
+    ],
+    "travelInfo": {
+      "nearestHub": "Bagdogra Airport (70 km) / New Jalpaiguri (NJP) Station",
+      "localTransport": "Shared jeeps, private cabs, and heritage toy train",
+      "idealFor": "Families, couples, and mountain railway fans"
+    }
+  }
+]

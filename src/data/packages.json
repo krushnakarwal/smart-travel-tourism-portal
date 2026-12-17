@@ -1,0 +1,77 @@
+[
+  {
+    "id": 101,
+    "title": "Himalayan Explorer Pack",
+    "badge": "Bestseller",
+    "days": "5 Days / 4 Nights",
+    "price": "₹15,499",
+    "highlights": [
+      "3-Star Mountain Resort",
+      "Solang Snow Activities",
+      "Private Cab & Breakfast"
+    ]
+  },
+  {
+    "id": 102,
+    "title": "Coastal Chill & Party",
+    "badge": "Trending",
+    "days": "4 Days / 3 Nights",
+    "price": "₹11,299",
+    "highlights": [
+      "Beachfront Stay",
+      "Scuba & Water Sports",
+      "Scooter Rental Included"
+    ]
+  },
+  {
+    "id": 103,
+    "title": "Royal Triangle Tour",
+    "badge": "Family Pick",
+    "days": "6 Days / 5 Nights",
+    "price": "₹18,999",
+    "highlights": [
+      "Heritage Haveli Stay",
+      "Guided Fort Tours",
+      "Cultural Dinner Show"
+    ]
+  },
+  {
+    "id": 104,
+    "title": "Kerala Backwater Escape",
+    "location": "Kerala, India",
+    "badge": "Honeymoon Special",
+    "days": "5 Days / 4 Nights",
+    "price": "₹16,999",
+    "highlights": [
+      "Munnar Tea Estate Stay",
+      "Alleppey Houseboat Cruise",
+      "Airport Pickup & Meals"
+    ]
+  },
+  {
+    "id": 105,
+    "title": "Sahyadri Monsoon Getaway",
+    "location": "Maharashtra, India",
+    "badge": "Weekend Deal",
+    "days": "3 Days / 2 Nights",
+    "price": "₹7,999",
+    "highlights": [
+      "Valley View Hill Resort",
+      "Waterfall & Fort Sightseeing",
+      "Breakfast & Evening Snacks"
+    ]
+  },
+  {
+    "id": 106,
+    "title": "Ladakh & Rishikesh Thrill Pack",
+    "location": "Ladakh & Rishikesh, India",
+    "badge": "Adventure Pick",
+    "days": "6 Days / 5 Nights",
+    "price": "₹22,499",
+    "highlights": [
+      "Pangong & Nubra Camp Stay",
+      "River Rafting & Cliff Jump",
+      "Guided Excursion & Transfers"
+    ]
+  }
+]
