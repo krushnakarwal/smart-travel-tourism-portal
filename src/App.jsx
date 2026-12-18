@@ -1,6 +1,7 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import Header from './components/Header';
 import Footer from './components/Footer';
+import ScrollToTop from './components/ScrollToTop';
 import { BackButton, ScrollToTopButton } from './components/NavigationExtras';
 import Home from './pages/Home';
 import Destinations from './pages/Destinations';
@@ -15,6 +16,7 @@ import NotFound from './pages/NotFound';
 function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <div className="app-shell">
         <Header />
         <main className="main-content">
